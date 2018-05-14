@@ -20,7 +20,7 @@ Note: The history of the team goes back as far as 2013; however, the current sta
 
 ### Spring 2018
 
-[UASB Design Manual](https://github.com/AguaClara/UASB/blob/master/UASB_Manual_Spring2018.md)
+[UASB Design Manual](https://github.com/AguaClara/UASB/blob/master/UASB_Manual_Spring2018.md)  
 [Symposium Presentation](https://docs.google.com/presentation/d/1HlOt3QwduvcUE1-q1j3W2VCLtRTx1YZtRwdGuUHw1Nc/edit?usp=sharing)
 
 ### Fall 2017
